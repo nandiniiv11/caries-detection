@@ -1,5 +1,3 @@
-# caries-detection
-
 # Dental Caries Detection using YOLOv8
 
 ## Overview
@@ -8,7 +6,7 @@ An AI-based dental caries detection system that uses computer vision and deep le
 
 The project implements **YOLOv8 (You Only Look Once)**, an object detection model, to detect and localise potential caries regions in dental images using bounding-box predictions.
 
-The objective is to explore how deep learning-based object detection can assist in the identification of dental caries across different dental image views.
+The objective is to explore how deep learning-based object detection can assist in identifying dental caries across different dental image views.
 
 ## Objectives
 
@@ -139,7 +137,7 @@ The model was additionally evaluated across different dental image views.
 | Maxillary Occlusal | 89 | 196 | 0.904 |
 | Mandibular | 82 | 253 | 0.963 |
 
-**Note:** The per-view results for Frontal, Left Lateral and Right Lateral views are based on very few annotated lesions and should not be interpreted as reliable estimates of performance.
+**Note:** The per-view results for Frontal, Left Lateral and Right Lateral views are based on relatively few annotated lesions and should not be interpreted as reliable estimates of performance.
 
 ## Project Workflow
 
@@ -159,21 +157,14 @@ The overall implementation follows these stages:
 ## Repository Structure
 
 ```text
-caries-detection-yolov8/
+Dental-Caries-Detection-YOLOv8/
 │
 ├── README.md
 │
-├── caries_detection_proj.ipynb
-│
-├── results/
-│   ├── metrics.json
-│   └── detection_visualisations/
-│
-└── models/
-    └── caries_best_model.pt
+└── caries_detection_proj.ipynb
 ```
 
-*The results and model directories are suggested organisational structures. Include these files only if you export them from the Kaggle notebook.*
+The Jupyter notebook contains the project implementation, including dataset preprocessing, model training, evaluation and result analysis.
 
 ## How to Run
 
